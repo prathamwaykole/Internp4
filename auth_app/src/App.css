@@ -1,0 +1,9 @@
+*{font-size:2.5vw;font-family:Cambria;}
+body{ 
+    background-image: url("Pixel.jpg");
+background-size: cover;
+background-repeat: no-repeat;
+background-position: center;}
+.nav{background-color:black;}
+.nav a { color:white ;text-decoration:none;margin:2vw;}
+h3{border:solid;width:70%;border-radius:3vw;}
